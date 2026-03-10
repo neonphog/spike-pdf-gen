@@ -1,0 +1,16 @@
+{
+  "name": "spike-pdf-gen",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "tsc --build && esbuild --bundle src/index.ts --outfile=dist/bundle.js",
+    "start": "npm test && esbuild --bundle src/index.ts --outfile=dist/bundle.js --watch --servedir=dist"
+  },
+  "dependencies": {
+    "pdfmake": "^0.3.6"
+  },
+  "devDependencies": {
+    "@types/pdfmake": "^0.3.2",
+    "esbuild": "^0.27.3",
+    "typescript": "^5.9.3"
+  }
+}
